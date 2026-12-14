@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>Skyrift II • The Ember Isles</title>
+<style>/*style*/</style>
+</head>
+<body>
+<svg style="position:absolute;width:0;height:0" aria-hidden="true"><defs>
+ <path id="wing" d="M-11 -3 Q-36 -23 -85 -22 Q-75 -13 -52 -12 L-68 -10 Q-58 -3 -36 -3 L-52 0 Q-43 6 -26 5 L-36 9 Q-24 14 -13 8 L-5 2 L-18 3 L-13 0 L-36 -8Z"/>
+ <symbol id="crest" viewBox="-90 -33 180 66"><g fill="currentColor"><use href="#wing"/><use href="#wing" transform="scale(-1 1)"/><path fill-rule="evenodd" d="M0 -31 L6 -7 L12 0 L4 10 L0 29 L-4 10 L-12 0 L-6 -7Z M0 -12 L-4 0 L0 10 L4 0Z"/></g></symbol>
+ <symbol id="user" viewBox="0 0 24 24"><circle cx="12" cy="7" r="4"/><path d="M4 21v-2q0-5 8-5t8 5v2 M19 5h5m-2.5-2.5v5"/></symbol>
+ <symbol id="mapIcon" viewBox="0 0 24 24"><path d="M2 5l7-3 6 3 7-3v17l-7 3-6-3-7 3zm7-3v17m6-14v17"/></symbol>
+ <symbol id="volume" viewBox="0 0 24 24"><path d="M3 9h4l6-5v16l-6-5H3z"/><path id="waves" d="M16 9q4 3 0 6m3-9q7 6 0 12"/></symbol>
+ <symbol id="pad" viewBox="0 0 24 24"><path d="M8 6h8q5-1 6 10t-6-1H8q-8 11-6 1T8 6zm-3 5h5M7.5 8.5v5M15 12h.5m2-2h.5"/></symbol>
+ <symbol id="menuIcon" viewBox="0 0 24 24"><path d="M2 6h20M2 12h20M2 18h20"/></symbol>
+</defs></svg>
+<canvas id="world"></canvas>
+<section id="title">
+ <div id="cover" style="background-image:url(data:image/png;base64,COVER)"></div><div id="sparks"></div>
+ <div id="opening">
+  <svg class="crest"><use href="#crest"/></svg>
+  <h1>Skyrift <span>II</span></h1><div class="subtitle">The Ember Isles</div>
+  <button id="start" class="gold">Take flight</button>
+  <button id="profiles" class="plain"><svg><use href="#user"/></svg><span id="profileName">Rider profiles</span></button>
+ </div>
+ <div id="corners"><button id="help" class="plain"><svg><use href="#pad"/></svg>Controls</button><button id="audio" class="round" aria-label="Toggle sound"><svg><use href="#volume"/></svg></button></div>
+</section>
+<section id="game" hidden>
+ <div id="hud">
+  <div id="identity"><svg class="crest"><use href="#crest"/></svg><div><b id="locationName"></b><small id="mountName"></small></div></div>
+  <div id="tools"><button class="round" id="openMap" aria-label="Map"><svg><use href="#mapIcon"/></svg></button><button class="round" id="openMenu" aria-label="Menu"><svg><use href="#menuIcon"/></svg></button></div>
+  <div id="aim"></div><div id="markers"></div>
+  <div id="mission"></div><div id="toast"></div>
+  <button id="interact" class="gold"></button>
+  <div id="stats"></div><div id="guideText"></div>
+  <div id="touch"><div id="stick"><div></div></div>
+    <div id="buttons"><button data-key="roll">Roll</button><button data-key="flap">Flap</button><button data-key="brake">Hover</button><button data-key="fire">Fire</button><button data-key="boost">Boost</button></div>
+  </div>
+ </div>
+</section>
+<section id="modal" hidden>
+ <div id="book">
+  <header><div class="kicker" id="chapter"></div><button id="back" class="round" aria-label="Close">×</button></header>
+  <nav id="tabs"></nav><div id="pages"></div>
+  <footer><span id="note"></span><button id="resume" class="gold">Resume</button></footer>
+ </div>
+</section>
+<div id="warning" hidden>Saving unavailable. Progress may be lost when you close this tab.</div>
+<script>/*three*/</script>
+<script>/*game*/</script>
+</body></html>
